@@ -3,7 +3,6 @@
   register: certificate_result_certificate_info
   community.crypto.x509_certificate_info:
     path: "{{ certificate_dir_certs }}/{{ item.crt }}"
-    select_crypto_backend: "{{ item.backend | d(certificate_default_backend) }}"
     valid_at: "{{ item.valid_at | d(omit) }}"
   loop: "{{ certificate_data }}"
   loop_control:

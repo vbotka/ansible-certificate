@@ -4,7 +4,6 @@
   community.crypto.openssl_privatekey_info:
     passphrase: "{{ item.passphrase | d(omit) }}"
     path: "{{ certificate_private_dir }}/{{ item.private }}"
-    select_crypto_backend: "{{ item.backend | d(certificate_default_backend) }}"
     return_private_key_data: "{{ item.return_private_key_data | d(omit) }}" # default: false
   register: certificate_result_privatekey_info
   loop: "{{ certificate_data }}"

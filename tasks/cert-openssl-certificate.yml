@@ -48,7 +48,6 @@
         privatekey_passphrase: "{{ item.passphrase | d(omit) }}"
         privatekey_path: "{{ certificate_private_dir }}/{{ item.private }}"
         provider: "{{ item.provider | d(certificate_default_provider) }}"
-        select_crypto_backend: "{{ item.backend | d(certificate_default_backend) }}"
         selevel: "{{ item.selevel | d(omit) }}"
         selfsigned_create_subject_key_identifier: "{{ item.selfsigned_create_subject_key_identifier | d(omit) }}"
         selfsigned_digest: "{{ item.selfsigned_digest | d(omit) }}"

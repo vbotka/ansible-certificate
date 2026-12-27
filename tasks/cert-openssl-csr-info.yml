@@ -3,7 +3,6 @@
   no_log: "{{ not certificate_debug_classified | bool }}"
   community.crypto.openssl_csr_info:
     path: "{{ certificate_dir_csr }}/{{ item.csr }}"
-    select_crypto_backend: "{{ item.backend | d(certificate_default_backend) }}"
   register: certificate_result_csr_info
   loop: "{{ certificate_data }}"
   loop_control:

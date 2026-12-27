@@ -10,12 +10,7 @@ vbotka.certificate 2.10 Release Notes
 
 Release Summary
 ---------------
-
-Major Changes
--------------
-
-Minor Changes
--------------
+Remove deprecated option select_crypto_backend from community.crypto modules.
 
 
 2.10.0

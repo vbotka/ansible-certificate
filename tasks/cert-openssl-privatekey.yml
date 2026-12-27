@@ -15,7 +15,6 @@
         owner: "{{ item.owner | d(certificate_private_owner) }}"
         passphrase: "{{ item.passphrase | d(omit) }}"
         path: "{{ certificate_private_dir }}/{{ item.private }}"
-        select_crypto_backend: "{{ item.backend | d(certificate_default_backend) }}"
         selevel: "{{ item.selevel | d(omit) }}"
         serole: "{{ item.serole | d(omit) }}"
         setype: "{{ item.setype | d(omit) }}"

@@ -21,7 +21,6 @@
       certificate_debug_classified: {{ certificate_debug_classified }}
       certificate_backup_conf: {{ certificate_backup_conf }}
 
-      certificate_default_backend: {{ certificate_default_backend }}
       certificate_default_size: {{ certificate_default_size }}
       certificate_default_type: {{ certificate_default_type }}
       certificate_default_provider: {{ certificate_default_provider }}
