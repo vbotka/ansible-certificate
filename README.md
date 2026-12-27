@@ -1,6 +1,6 @@
 # certificate
 
-[![Build Status](https://app.travis-ci.com/vbotka/ansible-certificate.svg?branch=master)](https://app.travis-ci.com/vbotka/ansible-certificate)
+[![license](https://img.shields.io/badge/license-BSD-red.svg)](https://docs.freebsd.org/en/articles/bsdl-gpl/)
 [![GitHub tag](https://img.shields.io/github/v/tag/vbotka/ansible-certificate)](https://github.com/vbotka/ansible-certificate/tags)
 
 This role is included in the collection [vbotka.freebsd](https://galaxy.ansible.com/ui/repo/published/vbotka/freebsd/) as [vbotka.freebsd.certificate](https://galaxy.ansible.com/ui/repo/published/vbotka/freebsd/content/role/certificate/).
